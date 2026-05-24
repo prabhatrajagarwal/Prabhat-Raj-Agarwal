@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prabhat Raj Agarwal</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#111;
+      color:white;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:#00ffcc;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+      font-size:17px;
+    }
+
+    nav a:hover{
+      color:#00ffcc;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,0.7),
+      rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:22px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#00ffcc;
+      color:black;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:white;
+    }
+
+    /* ABOUT */
+
+    .about{
+      padding:80px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      font-size:18px;
+    }
+
+    /* SERVICES */
+
+    .services{
+      padding:80px 20px;
+      background:#f0f0f0;
+      text-align:center;
+    }
+
+    .services h2{
+      font-size:40px;
+      margin-bottom:40px;
+    }
+
+    .service-boxes{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .box{
+      background:white;
+      width:300px;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-10px);
+    }
+
+    .box h3{
+      margin-bottom:15px;
+      color:#00aa88;
+    }
+
+    /* GALLERY */
+
+    .gallery{
+      padding:80px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .gallery h2{
+      font-size:40px;
+      margin-bottom:40px;
+    }
+
+    .gallery-images{
+      display:flex;
+      gap:20px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    .gallery-images img{
+      width:300px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .gallery-images img:hover{
+      transform:scale(1.05);
+    }
+
+    /* CONTACT */
+
+    .contact{
+      padding:80px 20px;
+      background:#f0f0f0;
+      text-align:center;
+    }
+
+    .contact h2{
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    .contact form{
+      max-width:600px;
+      margin:auto;
+    }
+
+    .contact input,
+    .contact textarea{
+      width:100%;
+      padding:15px;
+      margin:10px 0;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+    }
+
+    .contact button{
+      padding:15px 35px;
+      border:none;
+      background:#00ffcc;
+      color:black;
+      border-radius:8px;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .contact button:hover{
+      background:#111;
+      color:white;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:10px;
+      }
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content p{
+        font-size:18px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">Prabhat Raj Agarwal</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <h1>Welcome To My World</h1>
+
+      <p>
+        Motivation • Facts • Reels • Content Creation
+      </p>
+
+      <a href="https://www.instagram.com/prabhat_raj_agarwal?igsh=Zm5zdndsamE4ampw" class="btn">Follow Me</a>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+      Hello! Mera naam Prabhat Raj Agarwal  hai.
+      Main motivational aur facts based content create karta hu.
+      Yaha aapko professional reels editing, graphic design,
+      aur creative content ideas milenge.
+    </p>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section class="services" id="services">
+
+    <h2>My Services</h2>
+
+    <div class="service-boxes">
+
+      <div class="box">
+        <h3>Reels Editing</h3>
+        <p>
+          Professional Instagram reels editing with effects,
+          transitions and viral style editing.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Graphic Design</h3>
+        <p>
+          Logo design, thumbnails, banners and social media posts.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Content Creation</h3>
+        <p>
+          Motivation and facts content ideas for social media growth.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery" id="gallery">
+
+    <h2>My Gallery</h2>
+
+    <div class="gallery-images">
+
+      <img src="https://ibb.co/MxkS70pT">
+
+      <img src="https://ibb.co/YBJzhqS7">
+
+      <img src="https://ibb.co/7tGf2YVZ">
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form>
+
+      <input type="text" placeholder="Your Name">
+
+      <input type="email" placeholder="Your Email">
+
+      <textarea rows="5" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 PRABHAT RAJ AGARWAL | All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+</html>
